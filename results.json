@@ -1,0 +1,52 @@
+{
+  "repoUrl": "https://github.com/miurla/morphic",
+  "teamName": "MORPHIC",
+  "leaderName": "SURYANSHSK",
+  "branchName": "MORPHIC_SURYANSHSK_AI_Fix",
+  "pullRequestUrl": null,
+  "totalFailures": 2,
+  "totalFixes": 0,
+  "finalCIStatus": "FAILED",
+  "totalTimeTaken": "0m 15s",
+  "totalCommits": 0,
+  "fixes": [
+    {
+      "file": "-",
+      "bugType": "SYNTAX",
+      "line": 1,
+      "commitMessage": "[AI-AGENT] Could not fix SYNTAX in - - file not found",
+      "status": "FAILED",
+      "errorMessage": "The shell command `vitest` was not found, indicating it's either not installed or not in the system's PATH. Install vitest globally or locally in the project and ensure it's accessible in the environment.",
+      "description": "File not found in repository"
+    },
+    {
+      "file": "-",
+      "bugType": "SYNTAX",
+      "line": 1,
+      "commitMessage": "[AI-AGENT] Could not fix SYNTAX in - - file not found",
+      "status": "FAILED",
+      "errorMessage": "The command 'vitest' was not found. This indicates that vitest is either not installed or not accessible in the current environment's PATH. Install vitest globally or locally within the project and ensure it's in the PATH.",
+      "description": "File not found in repository"
+    }
+  ],
+  "ciTimeline": [
+    {
+      "iteration": 1,
+      "passed": false,
+      "timestamp": "2026-03-05T05:01:33.744Z"
+    },
+    {
+      "iteration": 2,
+      "passed": false,
+      "timestamp": "2026-03-05T05:01:35.646Z"
+    }
+  ],
+  "score": {
+    "base": 100,
+    "timeBonus": 10,
+    "commitPenalty": 0,
+    "final": 100
+  },
+  "forked": true,
+  "originalRepo": "miurla/morphic"
+}
